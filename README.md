@@ -2,7 +2,7 @@
 
 **PG-AsyncDiff: Physics-guided asynchronous SAR diffusion for long-gap optical time-series reconstruction across heterogeneous surface dynamics**
 
-Zheng Luo<sup>1</sup>, Zhenfeng Shao<sup>1,\*</sup>, Hong Shu<sup>1,\*</sup>, Zhizheng Zhang<sup>1</sup>, Bo Liu<sup>1</sup>, Bingwei Hui<sup>2</sup>, Yi Bao<sup>3,1</sup>
+Zheng Luo<sup>1</sup>, Zhenfeng Shao<sup>1,\*</sup>, Hong Shu<sup>1,\*</sup>, Zhizheng Zhang<sup>1</sup>, Bingwei Hui<sup>2</sup>, Bo Liu<sup>1</sup>, Yi Bao<sup>3,1</sup>
 
 <sup>1</sup> State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Wuhan 430079, China  
 <sup>2</sup> Key Laboratory of Automatic Target Recognition, School of Electronic Science, National University of Defense Technology, 410073, China  
@@ -49,7 +49,7 @@ If you find this work useful for your research, please consider citing our paper
 ```bibtex
 @article{Luo_PGAsyncDiff,
   title   = {{PG-AsyncDiff}: Physics-guided asynchronous {SAR} diffusion for long-gap optical time-series reconstruction across heterogeneous surface dynamics},
-  author  = {Luo, Zheng and Shao, Zhenfeng and Shu, Hong and Zhang, Zhizheng and Liu, Bo and Hui, Bingwei and Bao, Yi},
+  author  = {Luo, Zheng and Shao, Zhenfeng and Shu, Hong and Zhang, Zhizheng and Hui, Bingwei and Liu, Bo and Bao, Yi},
   journal = {Remote Sensing of Environment (Under Review)},
   year    = {2026}
 }
