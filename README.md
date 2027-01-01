@@ -29,15 +29,15 @@ This repository serves as the official code and benchmark release hub for PG-Asy
 
 Upon publication, we will release:
 - [ ] Training and 10-step DDIM / GG-PGS inference code (`PG-AsyncDiff`)
-- [ ] Pretrained model checkpoints for **MultiScene-Async-SITS-v1** and **SODAS**
-- [ ] Spatial split definitions, evaluation manifests, and Google Earth Engine (GEE) data preparation scripts for **MultiScene-Async-SITS-v1**
+- [ ] Pretrained model checkpoints for **MultiScene-Async-SITS** and **SODAS**
+- [ ] Spatial split definitions, evaluation manifests, and Google Earth Engine (GEE) data preparation scripts for **MultiScene-Async-SITS**
 - [ ] Evaluation scripts for 30-day/60-day continuous gaps, boundary-degradation protocols, and downstream NDVI/NDWI analyses
 
 ---
 
 ## Data Availability
 
-- **Sentinel-2 L2A** and **Sentinel-1 GRD** imagery used to construct *MultiScene-Async-SITS-v1* are publicly accessible via Google Earth Engine and the Copernicus Data Space Ecosystem.
+- **Sentinel-2 L2A** and **Sentinel-1 GRD** imagery used to construct *MultiScene-Async-SITS* are publicly accessible via Google Earth Engine and the Copernicus Data Space Ecosystem.
 - The public **SODAS** benchmark is available from its original release.
 
 ---
